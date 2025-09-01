@@ -1,0 +1,52 @@
+    1  base="/wsuarez874/veronica"
+    2  mkdir -p $base/unab $base/materias $base/personal
+    3  echo " > $base/unab/semillero.txt
+
+
+
+
+
+
+fsadfsa
+
+cd /home
+    4  ls -R /wsuarez874/veronica
+    5  echo "" > /wsuarez874/veronica/unab/semillero.txt
+    6  ls -R /wsuarez874/veronica/unab/
+    7  echo "" > /wsuarez874/fabian/unab/semillero.txt
+    8  ls -R /wsuarez874/fabian/unab/
+    9  echo "" > /wsuarez874/santoyo/unab/semillero.txt
+   10  echo "" > /wsuarez874/javier/unab/semillero.txt
+   11  echo "" > /wsuarez874/yamid/unab/semillero.txt
+   12  echo "veronica@unab.edu.co - Veronica Chajin" > /wsuarez874/veronica/personal/datos.txt
+   13  echo "fsuarez@unab.edu.co - Fabian Suarez" > /wsuarez874/fabian/personal/datos.txt
+   14  echo "jsdiaz@unab.edu.co - Julian Santoyo" > /wsuarez874/santoyo/personal/datos.txt
+   15  echo "ygamba@unab.edu.co - Yamid Gamba" > /wsuarez874/yamid/personal/datos.txt
+   16  echo "jpinzon@unab.edu.co - Javier Pinzon" > /wsuarez874/javier/personal/datos.txt
+   17  cat /wsuarez874/javier/personal/datos.txt 
+   18  cat /wsuarez874/yamid/personal/datos.txt 
+   19  clear
+   20  echo -e "Ing de Software" > /wsuarez874/veronica/materias/materias.txt
+   21  echo -e "Estructura de datos y backend" > /wsuarez874/fabian/materias/materias.txt
+   22  echo -e "Diseño de Interfaces" > /wsuarez874/santoyo/materias/materias.txt
+   23  echo -e "Infraestructura Tecnologica" > /wsuarez874/yamid/materias/materias.txt
+   24  echo -e "Arquitectura de Software" > /wsuarez874/javier/materias/materias.txt
+   25  cat /wsuarez874/javier/materias/materias.txt 
+   26  echo "Wilson Suarez - 4.4" > /wsuarez874/veronica/materias/notas.txt
+   27  echo "Wilson Suarez - 4.0" > /wsuarez874/fabian/materias/notas.txt
+   28  echo "Wilson Suarez - 4.2" > /wsuarez874/santoyo/materias/notas.txt
+   29  echo "Wilson Suarez - 5.0" > /wsuarez874/yamid/materias/notas.txt
+   30  echo "Wilson Suarez - 4.5" > /wsuarez874/javier/materias/notas.txt
+   31  cat /wsuarez874/yamid/materias/materias.txt
+   32  cat /wsuarez874/yamid/materias/notas.txt 
+   33  for u in veronica fabian santoyo javier yamid; do tar -czvf ${u}.tar.gz /wsuarez874/$u; done
+   34  ls -l *.tar.gz
+   35  cp *.tar.gz /root/
+   36  pwd
+   37  ls -l /root/*.tar.gz
+   38  dnf install git -y
+   39  git --version
+   40  mkdir /wsuarez874
+   41  cd /wsuarez874/
+   42  git init
+   43  history > comandos.txt
